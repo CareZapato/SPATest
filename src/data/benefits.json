@@ -1,0 +1,34 @@
+[
+  {
+    "id": "benefit-primera-reserva",
+    "nombre": "Primera Reserva con Descuento",
+    "descripcion": "15% de descuento en tu primera sesión. Porque empezar a cuidarte merece un impulso.",
+    "tipo": "descuento",
+    "porcentajeDescuento": 15,
+    "activo": true
+  },
+  {
+    "id": "benefit-pack-4",
+    "nombre": "Pack de 4 Sesiones",
+    "descripcion": "Adquiere 4 sesiones y obtén 20% de descuento. Ideal para mantener el bienestar constante.",
+    "tipo": "pack",
+    "porcentajeDescuento": 20,
+    "activo": true
+  },
+  {
+    "id": "benefit-referido",
+    "nombre": "Beneficio por Referido",
+    "descripcion": "Recomienda a un amigo y ambos reciben 10% de descuento en su próxima sesión.",
+    "tipo": "referido",
+    "porcentajeDescuento": 10,
+    "activo": true
+  },
+  {
+    "id": "benefit-frecuente",
+    "nombre": "Cliente Frecuente",
+    "descripcion": "Después de 5 sesiones, obtén tu sexta con 25% de descuento.",
+    "tipo": "frecuente",
+    "porcentajeDescuento": 25,
+    "activo": true
+  }
+]

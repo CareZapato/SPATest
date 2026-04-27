@@ -1,0 +1,420 @@
+﻿/* Experience Section - Diseño tradicional con carousel SIN SCROLL */
+.experience {
+  background: linear-gradient(135deg, var(--color-beige) 0%, var(--color-white-warm) 100%);
+  padding: 2rem 0;
+  min-height: 100vh;
+  max-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.experience-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Header */
+.experience-header {
+  text-align: center;
+  margin-bottom: 1.2rem;
+}
+
+.experience-subtitle {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  color: var(--color-brown);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.experience-header h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: var(--color-text);
+  margin-bottom: 0.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.experience-description {
+  font-size: 1rem;
+  color: var(--color-text);
+  opacity: 0.8;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Content Layout */
+.experience-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+/* Carousel de imágenes */
+.experience-carousel {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 50px rgba(47, 52, 48, 0.15);
+  background: white;
+}
+
+.carousel-image-container {
+  width: 100%;
+  height: 380px;
+}
+
+.carousel-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Botones de navegación del carousel */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: white;
+  border: none;
+  font-size: 1.8rem;
+  color: var(--color-text);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.carousel-btn:hover {
+  background: var(--color-brown);
+  color: white;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-btn.prev {
+  left: 1rem;
+}
+
+.carousel-btn.next {
+  right: 1rem;
+}
+
+/* Indicadores */
+.carousel-indicators {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.5rem;
+  z-index: 10;
+}
+
+.indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.indicator:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.indicator.active {
+  width: 24px;
+  border-radius: 4px;
+  background: white;
+}
+
+/* Panel de información - SIN ICONOS */
+.experience-info {
+  background: white;
+  padding: 1.5rem 1.8rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(47, 52, 48, 0.1);
+  max-height: 380px;
+  overflow: hidden;
+}
+
+.experience-info::-webkit-scrollbar {
+  width: 5px;
+}
+
+.experience-info::-webkit-scrollbar-track {
+  background: rgba(155, 122, 90, 0.1);
+  border-radius: 3px;
+}
+
+.experience-info::-webkit-scrollbar-thumb {
+  background: var(--color-brown);
+  border-radius: 3px;
+}
+
+.sense-name {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  color: var(--color-brown);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.sense-title {
+  font-size: 1.4rem;
+  color: var(--color-text);
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.sense-description {
+  font-size: 0.95rem;
+  color: var(--color-text);
+  opacity: 0.8;
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+}
+
+.sense-details {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  opacity: 0.7;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* Navegación inferior - SIN ICONOS */
+.experience-navigation {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.8rem;
+}
+
+.nav-button {
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(47, 52, 48, 0.08);
+}
+
+.nav-button:hover {
+  border-color: var(--color-brown);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(47, 52, 48, 0.12);
+}
+
+.nav-button.active {
+  border-color: var(--color-brown);
+  background: var(--color-beige);
+}
+
+.nav-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.nav-label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: 0.5px;
+}
+
+.nav-subtitle {
+  font-size: 0.72rem;
+  color: var(--color-text);
+  opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .experience {
+    padding: 2rem 0;
+    min-height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .experience-header {
+    margin-bottom: 1rem;
+  }
+
+  .experience-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .experience-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .carousel-image-container {
+    height: 320px;
+  }
+
+  .experience-info {
+    max-height: none;
+    padding: 1.5rem;
+  }
+
+  .experience-navigation {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.7rem;
+  }
+
+  .nav-button {
+    padding: 0.7rem 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-header {
+    margin-bottom: 0.8rem;
+  }
+
+  .experience-subtitle {
+    font-size: 0.7rem;
+  }
+
+  .experience-header h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .experience-description {
+    font-size: 0.85rem;
+  }
+
+  .carousel-image-container {
+    height: 280px;
+  }
+
+  .carousel-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 1.6rem;
+  }
+
+  .carousel-btn.prev {
+    left: 0.7rem;
+  }
+
+  .carousel-btn.next {
+    right: 0.7rem;
+  }
+
+  .experience-info {
+    padding: 1.2rem;
+  }
+
+  .sense-name {
+    font-size: 0.7rem;
+  }
+
+  .sense-title {
+    font-size: 1.2rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .sense-description {
+    font-size: 0.85rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .sense-details {
+    font-size: 0.8rem;
+  }
+
+  .experience-navigation {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.6rem;
+  }
+
+  .nav-button {
+    padding: 0.6rem;
+  }
+
+  .nav-label {
+    font-size: 0.8rem;
+  }
+
+  .nav-subtitle {
+    font-size: 0.65rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .experience-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .experience-description {
+    font-size: 0.8rem;
+  }
+
+  .carousel-image-container {
+    height: 240px;
+  }
+
+  .carousel-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 1.4rem;
+  }
+
+  .experience-info {
+    padding: 1rem;
+  }
+
+  .sense-title {
+    font-size: 1.1rem;
+  }
+
+  .sense-description {
+    font-size: 0.8rem;
+  }
+
+  .sense-details {
+    font-size: 0.75rem;
+  }
+
+  .experience-navigation {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .nav-label {
+    font-size: 0.75rem;
+  }
+
+  .nav-subtitle {
+    font-size: 0.6rem;
+  }
+}

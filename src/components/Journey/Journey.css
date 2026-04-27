@@ -1,0 +1,302 @@
+﻿/* Journey Section - Banner Elegante Delgado */
+.journey {
+  background: var(--color-white-warm);
+  padding: 0;
+  width: 100%;
+  position: relative;
+}
+
+.journey-banner-container {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* Slide del banner */
+.banner-slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.banner-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Overlay elegante */
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(47, 52, 48, 0.4) 0%,
+    rgba(47, 52, 48, 0.6) 50%,
+    rgba(47, 52, 48, 0.75) 100%
+  );
+}
+
+/* Contenido del banner - CENTRADO FORZADO */
+.banner-content {
+  position: absolute !important;
+  left: 50% !important;
+  top: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  padding: 0 2rem;
+  max-width: 900px;
+  z-index: 10;
+  color: white;
+  text-align: center;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-number {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--color-beige);
+  margin-bottom: 0.8rem;
+  text-transform: uppercase;
+}
+
+.banner-title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 1.2rem;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.banner-description {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 300;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* Flechas de navegación */
+.banner-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  color: white;
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 20;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.banner-arrow:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.banner-arrow.prev {
+  left: 2rem;
+}
+
+.banner-arrow.next {
+  right: 2rem;
+}
+
+/* Indicadores */
+.banner-indicators {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.6rem;
+  z-index: 20;
+}
+
+.indicator-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.indicator-dot:hover {
+  border-color: white;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.indicator-dot.active {
+  width: 32px;
+  border-radius: 5px;
+  background: white;
+  border-color: white;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .journey-banner-container {
+    height: 320px;
+  }
+
+  .banner-content {
+    padding: 0 2.5rem;
+    width: 92%;
+  }
+
+  .banner-title {
+    font-size: 2.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .banner-description {
+    font-size: 0.95rem;
+  }
+
+  .banner-arrow {
+    width: 45px;
+    height: 45px;
+    font-size: 2rem;
+  }
+
+  .banner-arrow.prev {
+    left: 1.5rem;
+  }
+
+  .banner-arrow.next {
+    right: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .journey-banner-container {
+    height: 260px;
+  }
+
+  .banner-content {
+    padding: 0 1.2rem;
+    max-width: 100%;
+    width: 96%;
+  }
+
+  .banner-overlay {
+    background: radial-gradient(
+      ellipse at center,
+      rgba(47, 52, 48, 0.55) 0%,
+      rgba(47, 52, 48, 0.72) 50%,
+      rgba(47, 52, 48, 0.85) 100%
+    );
+  }
+
+  .banner-number {
+    font-size: 0.6rem;
+    margin-bottom: 0.6rem;
+    letter-spacing: 2px;
+  }
+
+  .banner-title {
+    font-size: 1.7rem;
+    margin-bottom: 0.8rem;
+    line-height: 1.15;
+  }
+
+  .banner-description {
+    font-size: 0.82rem;
+    max-width: 100%;
+    line-height: 1.5;
+  }
+
+  .banner-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 1.7rem;
+  }
+
+  .banner-arrow.prev {
+    left: 0.8rem;
+  }
+
+  .banner-arrow.next {
+    right: 0.8rem;
+  }
+
+  .banner-indicators {
+    bottom: 0.8rem;
+  }
+
+  .indicator-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .indicator-dot.active {
+    width: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .journey-banner-container {
+    height: 220px;
+  }
+
+  .banner-content {
+    padding: 0 1rem;
+    width: 98%;
+  }
+
+  .banner-number {
+    font-size: 0.55rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .banner-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .banner-description {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .banner-arrow {
+    width: 32px;
+    height: 32px;
+    font-size: 1.5rem;
+  }
+
+  .banner-arrow.prev {
+    left: 0.5rem;
+  }
+
+  .banner-arrow.next {
+    right: 0.5rem;
+  }
+}

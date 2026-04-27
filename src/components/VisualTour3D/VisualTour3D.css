@@ -1,0 +1,129 @@
+.visual-tour {
+  background: linear-gradient(180deg, var(--color-white-warm) 0%, var(--color-beige) 100%);
+  min-height: 200vh;
+  padding: 5rem 2rem 10rem;
+}
+
+.tour-header {
+  text-align: center;
+  margin-bottom: 5rem;
+  position: sticky;
+  top: 120px;
+  z-index: 10;
+}
+
+.tour-header h2 {
+  color: var(--color-text);
+  margin-bottom: 1rem;
+}
+
+.tour-header p {
+  font-size: 1.1rem;
+  color: var(--color-text);
+  opacity: 0.7;
+}
+
+.scenes-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+  perspective: 1500px;
+  padding: 4rem 0;
+}
+
+.scene-card {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  transform-style: preserve-3d;
+}
+
+.scene-image {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 
+    0 20px 60px rgba(47, 52, 48, 0.15),
+    0 0 0 1px rgba(255, 255, 255, 0.5);
+  height: 500px;
+}
+
+.scene-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.scene-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60%;
+  background: linear-gradient(to top, rgba(47, 52, 48, 0.85), transparent);
+}
+
+.scene-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 3rem;
+  color: white;
+  z-index: 2;
+}
+
+.scene-number {
+  display: inline-block;
+  font-size: 3rem;
+  font-family: var(--font-serif);
+  opacity: 0.5;
+  margin-bottom: 0.5rem;
+}
+
+.scene-content h3 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.scene-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 600px;
+  opacity: 0.95;
+}
+
+@media (max-width: 768px) {
+  .visual-tour {
+    min-height: 150vh;
+    padding: 3rem 1.5rem 6rem;
+  }
+
+  .scenes-container {
+    gap: 5rem;
+  }
+
+  .scene-image {
+    height: 350px;
+  }
+
+  .scene-content {
+    padding: 2rem;
+  }
+
+  .scene-number {
+    font-size: 2rem;
+  }
+
+  .scene-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .scene-content p {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "masaje-relajante",
+    "nombre": "Masaje Relajante",
+    "descripcion": "Una sesión suave pensada para liberar tensiones cotidianas y reconectar con tu cuerpo. Presión delicada, movimientos fluidos y una pausa real.",
+    "duracion": "60 minutos",
+    "precioEstimado": "$35.000",
+    "beneficios": [
+      "Reduce el estrés acumulado",
+      "Mejora la calidad del sueño",
+      "Alivia tensión muscular leve",
+      "Sensación de bienestar profundo"
+    ],
+    "intensidad": "suave",
+    "recomendadoPara": [
+      "Personas con estrés constante",
+      "Primera vez en masajes",
+      "Búsqueda de descanso profundo"
+    ],
+    "imagen": "/assets/services/masajes-relajantes.jpg",
+    "cta": "Reservar sesión"
+  },
+  {
+    "id": "masaje-descontracturante",
+    "nombre": "Masaje Descontracturante",
+    "descripcion": "Trabaja en zonas específicas con tensión acumulada. Presión firme y técnicas enfocadas en soltar nudos y rigidez corporal.",
+    "duracion": "75 minutos",
+    "precioEstimado": "$45.000",
+    "beneficios": [
+      "Libera contracturas musculares",
+      "Mejora la movilidad",
+      "Alivia dolor localizado",
+      "Recuperación corporal efectiva"
+    ],
+    "intensidad": "profundo",
+    "recomendadoPara": [
+      "Personas con dolor muscular recurrente",
+      "Trabajo sedentario prolongado",
+      "Actividad física intensa"
+    ],
+    "imagen": "/assets/services/masaje-descontracturante.jpg",
+    "cta": "Reservar sesión"
+  },
+  {
+    "id": "masaje-focalizado",
+    "nombre": "Masaje Focalizado",
+    "descripcion": "Sesión breve centrada en una zona específica: espalda, cuello, piernas o pies. Ideal cuando el tiempo es limitado pero la necesidad es real.",
+    "duracion": "30 minutos",
+    "precioEstimado": "$20.000",
+    "beneficios": [
+      "Alivio rápido y efectivo",
+      "Atención en zona problemática",
+      "Sesión adaptable a tu agenda",
+      "Técnica precisa"
+    ],
+    "intensidad": "medio",
+    "recomendadoPara": [
+      "Tensión localizada",
+      "Poco tiempo disponible",
+      "Complemento a otras sesiones"
+    ],
+    "imagen": "/assets/services/masaje-focalizado.jpg",
+    "cta": "Reservar sesión"
+  },
+  {
+    "id": "masaje-migraña",
+    "nombre": "Masaje para Migraña y Tensión Cervical",
+    "descripcion": "Técnicas especializadas en cuello, hombros y cabeza. Diseñado para aliviar cefaleas tensionales y rigidez cervical crónica.",
+    "duracion": "50 minutos",
+    "precioEstimado": "$40.000",
+    "beneficios": [
+      "Reduce cefaleas tensionales",
+      "Libera tensión cervical",
+      "Mejora la circulación craneal",
+      "Previene episodios recurrentes"
+    ],
+    "intensidad": "medio",
+    "recomendadoPara": [
+      "Migrañas frecuentes",
+      "Tensión cervical crónica",
+      "Trabajo frente a pantalla"
+    ],
+    "imagen": "/assets/services/masajes-relajantes.jpg",
+    "cta": "Reservar sesión"
+  },
+  {
+    "id": "masaje-express",
+    "nombre": "Masaje Express",
+    "descripcion": "Una pausa breve pero efectiva. Enfoque en hombros, cuello y espalda alta. Perfecto para recargar energías sin salir de tu rutina.",
+    "duracion": "20 minutos",
+    "precioEstimado": "$15.000",
+    "beneficios": [
+      "Alivio inmediato",
+      "Sin necesidad de cambio de ropa",
+      "Ideal para pausas laborales",
+      "Recuperación rápida"
+    ],
+    "intensidad": "suave",
+    "recomendadoPara": [
+      "Jornadas largas de trabajo",
+      "Pausas activas",
+      "Mantenimiento semanal"
+    ],
+    "imagen": "/assets/services/masaje-express.jpg",
+    "cta": "Reservar sesión"
+  },
+  {
+    "id": "masaje-parejas",
+    "nombre": "Sesión para Parejas",
+    "descripcion": "Dos sesiones simultáneas en un ambiente compartido. Una experiencia de bienestar juntos, con atención personalizada para cada uno.",
+    "duracion": "60 minutos",
+    "precioEstimado": "$65.000",
+    "beneficios": [
+      "Experiencia compartida",
+      "Atención personalizada individual",
+      "Ambiente tranquilo y privado",
+      "Momento especial juntos"
+    ],
+    "intensidad": "suave",
+    "recomendadoPara": [
+      "Parejas que buscan desconectar juntos",
+      "Regalos especiales",
+      "Celebraciones"
+    ],
+    "imagen": "/assets/services/masaje-parejas.jpg",
+    "cta": "Reservar sesión"
+  }
+]
